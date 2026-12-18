@@ -1,0 +1,23 @@
+2026-12-18 16:39:53,351 - __main__ - INFO - House Price ML Pipeline Started
+2026-12-18 16:39:53,353 - data_loader - INFO - Loading training and testing datasets
+2026-12-18 16:39:53,444 - data_loader - INFO - Training shape: (1460, 81)
+2026-12-18 16:39:53,445 - data_loader - INFO - Test shape: (1459, 80)
+2026-12-18 16:39:53,445 - feature_engineering - INFO - Starting feature engineering
+2026-12-18 16:39:53,461 - feature_engineering - INFO - Feature engineering completed
+2026-12-18 16:39:53,462 - feature_engineering - INFO - Starting feature engineering
+2026-12-18 16:39:53,473 - feature_engineering - INFO - Feature engineering completed
+2026-12-18 16:39:54,154 - train - INFO - Starting model training
+2026-12-18 16:39:54,168 - train - INFO - Training Ridge
+2026-12-18 16:39:54,251 - train - INFO - Ridge RMSLE: 0.13482
+2026-12-18 16:39:54,252 - train - INFO - Training Random Forest
+2026-12-18 16:39:59,703 - train - INFO - Random Forest RMSLE: 0.14485
+2026-12-18 16:39:59,703 - train - INFO - Training Extra Trees
+2026-12-18 16:40:07,579 - train - INFO - Extra Trees RMSLE: 0.13774
+2026-12-18 16:40:07,580 - train - INFO - Training XGBoost
+2026-12-18 16:40:08,177 - train - INFO - XGBoost RMSLE: 0.13196
+2026-12-18 16:40:08,186 - train - INFO - Best model: XGBoost
+2026-12-18 16:40:08,665 - train - INFO - Best model saved successfully
+2026-12-18 16:40:08,717 - predict - INFO - Model loaded successfully
+2026-12-18 16:40:08,717 - predict - INFO - Generating predictions
+2026-12-18 16:40:08,780 - predict - INFO - Submission saved: C:\Users\saumi\Work\Machine Learning\House-Prices\artifacts\submission.csv
+2026-12-18 16:40:08,787 - __main__ - INFO - ML Pipeline Completed Successfully
