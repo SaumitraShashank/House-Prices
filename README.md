@@ -9,4 +9,4 @@ A real estate company wants to develop a house price prediction system that esti
 - Neighborhood.
 - Year built and renovation year.
 - Roof, exterior and construction materials.
-  ML objective: Build a regression model that predicts the SalePrice of a house.
+## ML objective: Build a regression model that predicts the SalePrice of a house.
